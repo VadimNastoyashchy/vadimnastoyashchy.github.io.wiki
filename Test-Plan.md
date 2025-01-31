@@ -158,26 +158,26 @@ For a test case to pass, all the expected outcomes must align with the specified
   - GitHub repository: https://github.com/VadimNastoyashchy/vadimnastoyashchy.github.io 
 
 ### 10. Responsibilities
-### Product Owner [Vadym Nastoiashchyi]
-- Clarifying the product vision and detailed user requirements.
-- Providing quick decisions on issues and changes emerging from test results that may impact the product scope or timeline.
-- Reviewing test plans and cases to ensure they adequately cover the intended use cases and user stories.
-- Participating in key testing reviews and approving the scenarios for User Acceptance Testing (UAT).
-- Assessing the overall quality of the product post-testing and before release to make the final go/no-go decision.
+- **Product Owner [Vadym Nastoiashchyi]**
+  - Clarifying the product vision and detailed user requirements.
+  - Providing quick decisions on issues and changes emerging from test results that may impact the product scope or timeline.
+  - Reviewing test plans and cases to ensure they adequately cover the intended use cases and user stories.
+  - Participating in key testing reviews and approving the scenarios for User Acceptance Testing (UAT).
+  - Assessing the overall quality of the product post-testing and before release to make the final go/no-go decision.
 
-### Testing Team Lead [Oleh Babenko]
-- Overall management and coordination of testing activities.
-- Development and approval of test strategies and plans.
-- Designing and overseeing the creation of detailed test cases to align with project requirements.
-- Organizing and coordinating User Acceptance Testing (UAT) with selected end users to collect actionable feedback.
+- **Testing Team Lead [Oleh Babenko]**
+  - Overall management and coordination of testing activities.
+  - Development and approval of test strategies and plans.
+  - Designing and overseeing the creation of detailed test cases to align with project requirements.
+  - Organizing and coordinating User Acceptance Testing (UAT) with selected end users to collect actionable feedback.
 
-### Tester [Maryna Mala]
-- Executing test cases, including functional, performance, and security tests.
-- Detailed documentation of test outcomes, issues encountered, and insightful analysis on the results.
-- Setting up and maintaining test environments tailored for specific test cases.
-- Assisting in the automation of test processes and execution of automated tests.
-- Supporting performance testing activities by configuring tests, analyzing results, and recommending optimizations.
-- Cooperating closely with the Testing Team Lead to ensure efficient communication and comprehensive reporting to stakeholders.
+- **Tester [Maryna Mala]**
+  - Executing test cases, including functional, performance, and security tests.
+  - Detailed documentation of test outcomes, issues encountered, and insightful analysis on the results.
+  - Setting up and maintaining test environments tailored for specific test cases.
+  - Assisting in the automation of test processes and execution of automated tests.
+  - Supporting performance testing activities by configuring tests, analyzing results, and recommending optimizations.
+  - Cooperating closely with the Testing Team Lead to ensure efficient communication and comprehensive reporting to stakeholders.
 
 ### 11. Schedule
 | Week | Activity Description                          | Key Deliverables                               |
