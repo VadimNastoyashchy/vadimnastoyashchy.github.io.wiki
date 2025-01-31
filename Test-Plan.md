@@ -193,8 +193,6 @@ For a test case to pass, all the expected outcomes must align with the specified
 |      |                                               | Project Retrospective and Closure Activities   |
 
 ### 12. Approval Criteria
-### Approval Criteria
-
 1. **Test Plan Approval**
    Before any testing activities commence, the complete test plan must be reviewed and approved by:
    - Product Owner: [Vadym Nastoiashchyi]
