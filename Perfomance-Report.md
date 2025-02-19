@@ -30,11 +30,13 @@ Key Insights and Recommendations:
 - Excessive DOM Size: Optimize to reduce the DOM size which stands significantly high.
 - Reduction of Render-Blocking Resources: Potential savings of up to 1,460 milliseconds.
 
+<img width="593" alt="image" src="https://github.com/user-attachments/assets/cedbaeeb-cf34-4174-929f-d4c4665427ca" />
 
+<img width="593" alt="image" src="https://github.com/user-attachments/assets/83b43418-1816-494b-b4b1-fcf71703a49c" />
 
+<img width="590" alt="image" src="https://github.com/user-attachments/assets/09c4e597-019e-4015-a54f-5fb8c86c1c91" />
 
-
-
+<img width="590" alt="image" src="https://github.com/user-attachments/assets/844c8b51-3a69-43ea-bb88-f97b3c0bc087" />
 
 Desktop Assessment:
 
@@ -57,11 +59,11 @@ Key Insights and Recommendations:
 - Server Response Time: Quick response at 140 milliseconds, but always room for improvement.
 - Efficient Loading Visual Elements: Identified element loading times reaching 1,180 milliseconds suggesting focused optimization might be needed here.
 
+<img width="590" alt="image" src="https://github.com/user-attachments/assets/2d0d6c7a-1e50-49a4-984e-82b2b51852d2" />
 
+<img width="590" alt="image" src="https://github.com/user-attachments/assets/2befaa3c-8432-4b5f-bc17-99088f502452" />
 
-
-
-
+<img width="588" alt="image" src="https://github.com/user-attachments/assets/04c2a471-17a4-445f-badd-15f388d0b32e" />
 
 Both mobile and desktop assessments provide crucial insights into where performance enhancements can be made. These range from optimizing the loading times of large visual elements to refining code and resource management. Such optimizations will ensure that the application not only meets but exceeds performance expectations across both platforms.
 
@@ -75,12 +77,14 @@ Configuration:
    - Ramp-up Period: Configured to 10 seconds, meaning the tool increases the load gradually over this period until all 1000 users are active.
    - Loop Count: Set to Infinite, allowing the test to run continuously to observe performance over an extended period.
 
-
+<img width="588" alt="image" src="https://github.com/user-attachments/assets/af2230ce-5b6c-49f9-afb9-e14472f48f18" />
 
 2. HTTP Request Setup:
    - Protocol: HTTPS, ensuring that the testing mirrors the security protocol of most modern web applications.
    - Server Name or IP: The application under test was hosted at vadimnastoyashchy.github.io, focusing the testing on this specified domain.
    - Path & Method: The default GET method was utilized, targeting the root directory of the host, which is a typical scenario for initial page load testing.
+
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/6cb291a1-b871-4e5b-9793-f2d4ea54d814" />
 
 
 Results Observation:
@@ -97,6 +101,7 @@ Insights and Recommendations:
 - The latency and connection timings could potentially be improved by implementing a more efficient handling of static content or by utilizing a Content Delivery Network (CDN).
 - Given the stress test involved 1000 concurrent users, realism in user scenarios such as different user behaviors across diverse geographical locations could also be added in further tests to mimic real-world usage more accurately.
 
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/403ee92c-99b1-404b-918f-c80e886f6179" />
 
 
 3. WebPageTest:
@@ -185,6 +190,7 @@ These suggestions are designed to address specific performance and security conc
 Analysis:
 This assessment provided insight into the website's performance through Google Chrome's DevTools, particularly focusing on the ‘Performance’ tab. The notable metrics include a Largest Contentful Paint at 6.44 seconds, which could benefit from optimization strategies focused on speeding up resource load times. Minimal scripting and rendering times indicate efficient execution once resources are loaded. However, the total time taken from start to finish suggests room for improvement, particularly in resource loading strategies.
 
+<img width="596" alt="image" src="https://github.com/user-attachments/assets/b3356c1e-c8e5-4402-be85-c17d55b7746c" />
 
 
 Summary of the Comprehensive Performance Evaluation:
