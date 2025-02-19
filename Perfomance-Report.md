@@ -201,29 +201,29 @@ Image from miro.medium.com: https://miro.medium.com/v2/resize:fit:1400/0*9BY0h3o
 
 Corrected Loading Performance Metrics:
 From Vadym Nastoiashchyi :
-Queued at: 0 μs
-Start: 0.77 ms
-Queueing: 0.77 ms
-Stalled: 0.27 ms
-DNS Lookup: 13.52 ms
-Initial Connection: 87.24 ms
-SSL: 45.48 ms
-Request Sent: 1.80 ms
-Waiting for Server Response: 45.10 ms
-Content Download: 148.85 ms
+* Queued at: 0 μs
+* Start: 0.77 ms
+* Queueing: 0.77 ms
+* Stalled: 0.27 ms
+* DNS Lookup: 13.52 ms
+* Initial Connection: 87.24 ms
+* SSL: 45.48 ms
+* Request Sent: 1.80 ms
+* Waiting for Server Response: 45.10 ms
+* Content Download: 148.85 ms
 
 <img width="1440" alt="image" src="https://github.com/user-attachments/assets/c590c253-9a5a-4a34-8b7a-05d073c94b6a" />
 
 From miro.medium.com:
-Started at: 1.01 ms
-Queueing: 1.01 ms
-Stalled: 0.30 ms
-DNS Lookup: 7.49 ms
-SSL: 29.63 ms
-Initial Connection: 39.34 ms
-Request Sent: 13.02 ms
-Waiting for Server Response: 35.57 ms
-Content Download: 96.88 ms
+* Started at: 1.01 ms
+* Queueing: 1.01 ms
+* Stalled: 0.30 ms
+* DNS Lookup: 7.49 ms
+* SSL: 29.63 ms
+* Initial Connection: 39.34 ms
+* Request Sent: 13.02 ms
+* Waiting for Server Response: 35.57 ms
+* Content Download: 96.88 ms
 
 <img width="1440" alt="image" src="https://github.com/user-attachments/assets/31cd2ecc-7ba3-4012-b409-e9d8e89af320" />
 
