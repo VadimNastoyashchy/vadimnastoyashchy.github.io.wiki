@@ -192,6 +192,50 @@ This assessment provided insight into the website's performance through Google C
 
 <img width="596" alt="image" src="https://github.com/user-attachments/assets/b3356c1e-c8e5-4402-be85-c17d55b7746c" />
 
+Image Loading Performance Analysis:
+
+Image Parameters:
+Image from Vadym Nastoiashchyi : https://vadimnastoyashchy.github.io/assets/images/posts/js-library/0_9BY0h3oT-oe4eDAx.webp
+
+Image from miro.medium.com: https://miro.medium.com/v2/resize:fit:1400/0*9BY0h3oT-oe4eDAx
+
+Corrected Loading Performance Metrics:
+From Vadym Nastoiashchyi :
+Queued at: 0 μs
+Start: 0.77 ms
+Queueing: 0.77 ms
+Stalled: 0.27 ms
+DNS Lookup: 13.52 ms
+Initial Connection: 87.24 ms
+SSL: 45.48 ms
+Request Sent: 1.80 ms
+Waiting for Server Response: 45.10 ms
+Content Download: 148.85 ms
+
+<img width="1440" alt="image" src="https://github.com/user-attachments/assets/c590c253-9a5a-4a34-8b7a-05d073c94b6a" />
+
+From miro.medium.com:
+Started at: 1.01 ms
+Queueing: 1.01 ms
+Stalled: 0.30 ms
+DNS Lookup: 7.49 ms
+SSL: 29.63 ms
+Initial Connection: 39.34 ms
+Request Sent: 13.02 ms
+Waiting for Server Response: 35.57 ms
+Content Download: 96.88 ms
+
+<img width="1440" alt="image" src="https://github.com/user-attachments/assets/31cd2ecc-7ba3-4012-b409-e9d8e89af320" />
+
+Corrected Analysis:
+DNS Lookup and Initial Connection Times: The image from miro.medium.com resolved the DNS faster and established the initial connection more quickly than the image from Vadym Nastoiashchyi .
+
+SSL Establishment: The SSL handshake was faster for the image hosted on miro.medium.com.
+
+Content Download Time: The content download time was significantly longer for the image from Vadym Nastoiashchyi , indicating that the actual retrieval of image data took more time.
+
+Conclusion:
+The image hosted on the third-party domain (miro.medium.com) shows better performance in most metrics compared to the self-hosted image on Vadym Nastoiashchyi . The quicker DNS look-up, SSL handshake, and shorter waiting time for server response suggest a more optimized delivery infrastructure, potentially leveraging CDN benefits. This leads to improved performance, which is crucial for web content, especially images, that directly impact user experience and page loading times
 
 Summary of the Comprehensive Performance Evaluation:
 
