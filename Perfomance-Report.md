@@ -30,13 +30,13 @@ Key Insights and Recommendations:
 - Excessive DOM Size: Optimize to reduce the DOM size which stands significantly high.
 - Reduction of Render-Blocking Resources: Potential savings of up to 1,460 milliseconds.
 
-<img width="593" alt="image" src="https://github.com/user-attachments/assets/cedbaeeb-cf34-4174-929f-d4c4665427ca" />
+> > <img width="593" alt="image" src="https://github.com/user-attachments/assets/cedbaeeb-cf34-4174-929f-d4c4665427ca" />
 
-<img width="593" alt="image" src="https://github.com/user-attachments/assets/83b43418-1816-494b-b4b1-fcf71703a49c" />
+> > <img width="593" alt="image" src="https://github.com/user-attachments/assets/83b43418-1816-494b-b4b1-fcf71703a49c" />
 
-<img width="590" alt="image" src="https://github.com/user-attachments/assets/09c4e597-019e-4015-a54f-5fb8c86c1c91" />
+> > <img width="590" alt="image" src="https://github.com/user-attachments/assets/09c4e597-019e-4015-a54f-5fb8c86c1c91" />
 
-<img width="590" alt="image" src="https://github.com/user-attachments/assets/844c8b51-3a69-43ea-bb88-f97b3c0bc087" />
+> > <img width="590" alt="image" src="https://github.com/user-attachments/assets/844c8b51-3a69-43ea-bb88-f97b3c0bc087" />
 
 Desktop Assessment:
 
