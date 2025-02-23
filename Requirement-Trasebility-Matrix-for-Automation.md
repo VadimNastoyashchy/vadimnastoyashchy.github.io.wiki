@@ -11,7 +11,7 @@ VAD-NAST - 27 | User should be able to see preview posts on the Home page | Home
 VAD-NAST - 28 | User should be able to use pagination to navigate between `Older`/`Newer` pages | Home Page | Hight |   | Automated | Pass 
 VAD-NAST - 29 | User shoud be able to search post (article) | Search | Hight |   | Automated | Pass 
 VAD-NAST - 31 | Side menu (links) should works correctly | Side menu | Hight |   | Automated | Pass
-VAD-NAST - 32 | Header section on the Home page is visible and contains working links | Header | Medium |   | Automated |  
+VAD-NAST - 32 | Header section on the Home page is visible and contains working links | Header | Medium |   | Automated | Pass 
 VAD-NAST - 33 | User should be able to navigate to the Home page from the header logo | Header | Medium |   | To automate |  
 VAD-NAST - 34 | User should be able to navigate to the Home page using `Home` link from the side bar | Side menu | Hight |   | To automate |  
 VAD-NAST - 35 | About page (image, title, text, links) works as expected | About Page | Hight |   | Automated | Pass  
