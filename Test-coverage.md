@@ -1,11 +1,17 @@
 # Test coverage by feature
-| Feature    | Smoke | Regression | Performance | Accessibility | Total | 
-| ---------- | ----- | ---------- | ----------- | ------------- | ----- | 
-| Homepage   | 2     | 4          | 3           | 2             | 11    |  
-| Header     | 1     | 1          | 0           | 1             | 3     |     
-| Footer     | 0     | 1          | 0           | 1             | 2     |
-| Side Menu  | 0     | 2          | 1           | 1             | 4     |    
-| Search     | 1     | 8          | 0           | 0             | 9     | 
+| Feature       | Smoke | Regression | Performance | Accessibility | Total | 
+| ------------- | ----- | ---------- | ----------- | ------------- | ----- | 
+| Homepage      | 2     | 4          | 3           | 2             | 11    |  
+| Header        | 1     | 1          | 0           | 1             | 3     |     
+| Footer        | 0     | 1          | 0           | 1             | 2     |
+| Side Menu     | 0     | 2          | 1           | 1             | 4     |    
+| Search        | 1     | 8          | 0           | 0             | 9     | 
+| Post page     | 1     | 1          | 1           | 0             | 3     |
+| Mailchimp     | 0     | 1          | 0           | 0             | 1     |
+| Giscus        | 0     | 2          | 0           | 0             | 2     |
+| Related posts | 0     | 1          | 0           | 0             | 1     |
+| Tag Archive   | 0     | 1          | 0           | 0             | 1     |
+| About Page    | 0     | 1          | 0           | 0             | 1     |
 
 
 # List of test cases
@@ -55,3 +61,35 @@
 | Should handle input with special characters                              | Regression        |         |
 | Should be case-insensitive when searching                                | Regression        |         |
 | Should display search results with title and description                 | Regression        |         |
+
+## Post page
+|  Name                                        | Type              | Comment |
+|----------------------------------------------|-------------------|---------|
+| Verify user can open and read latest post    | Regression, Smoke |         |
+| Measure time to open and display a full post | Performance       |         |
+
+## Mailchimp
+|  Name                                | Type       | Comment |
+|--------------------------------------|------------|---------|
+| User can subscribe to the newsletter | Regression |         |
+
+## Giscus
+|  Name                                                              | Type       | Comment |
+|--------------------------------------------------------------------|------------|---------|
+| Is loaded and displays elements                                    | Regression |         |
+| Signed out user should not be able to leave reactions and comments | Regression |         |
+
+## Related posts
+|  Name                                                                        | Type       | Comment |
+|------------------------------------------------------------------------------|------------|---------|
+| Is visible on the page and contains working links to the 3 most recent posts | Regression |         |
+
+## Tag Archive
+|  Name                                                                    | Type       | Comment |
+|--------------------------------------------------------------------------|------------|---------|
+| User can open each tag archive from recent posts and see correct content | Regression |         |
+
+## About Page
+|  Name                                             | Type       | Comment |
+|---------------------------------------------------|------------|---------|
+| Is available and elements are present on the page | Regression |         |
