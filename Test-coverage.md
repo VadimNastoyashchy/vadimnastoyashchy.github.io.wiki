@@ -1,9 +1,11 @@
-# Test coverage
+# Test coverage by feature
 | Feature    | Smoke | Regression | Performance | Accessibility | Total | 
 | ---------- | ----- | ---------- | ----------- | ------------- | ----- | 
 | Homepage   | 2     | 4          | 3           | 2             | 11    |  
 | Header     | 1     | 1          | 0           | 1             | 3     |     
-| Footer     | 0     | 1          | 0           | 1             | 2     |     
+| Footer     | 0     | 1          | 0           | 1             | 2     |
+| Side Menu  | 0     | 2          | 1           | 1             | 4     |    
+| Search     | 1     | 8          | 0           | 0             | 9     | 
 
 
 # List of test cases
@@ -41,3 +43,15 @@
 | Navigation to the Home page from the side bar | Regression    |         |
 | Main Page Response after Sidebar Navigation   | Performance   |         |
 | Check navigation menu accessibility           | Accessibility |         |
+
+## Search
+|  Name                                                                    | Type              | Comment |
+|--------------------------------------------------------------------------|-------------------|---------|
+| Should return matching results for specific input                        | Regression, Smoke |         |
+| Should close when clicking search icon again                             | Regression        |         |
+| Should display correct results counter matching actual number of results | Regression        |         |
+| Should show no results for empty input                                   | Regression        |         |
+| Should show no results when input has no match                           | Regression        |         |
+| Should handle input with special characters                              | Regression        |         |
+| Should be case-insensitive when searching                                | Regression        |         |
+| Should display search results with title and description                 | Regression        |         |
