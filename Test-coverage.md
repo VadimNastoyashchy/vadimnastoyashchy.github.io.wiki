@@ -9,13 +9,23 @@
 # List of test cases
 
 ## Homepage
-|  Name                            | Type        | Comment     |
-|----------------------------------|-------------|-------------|
-| Verify homepage loads            |  Smoke      |             |
-| Verify recent posts visibility.  |  Regression |             |
+|  Name                                                                         | Type               | Comment     |
+|-------------------------------------------------------------------------------|--------------------|-------------|
+| Verify user can open and read latest post                                     |  Regression, Smoke |             |
+| Ensure the home page displays preview posts with correctly functioning links  |  Regression, Smoke |             |
+| Verify pagination is navigate correctly                                       |  Regression        |             |
+| GA Event is triggered from the Home Page                                      |  Regression        |             |
+| Complete Page Performance                                                     |  Performance       |             |
+| Check image load times are within acceptable limits                           |  Performance       |             |
+| Verify rapid page switches using pagination                                   |  Performance       |             |
 
 ## Header
-|  Name                            | Type        | Comment     |
-|----------------------------------|-------------|-------------|
-| Verify homepage loads            |  Smoke      |             |
-| Verify recent posts visibility.  |  Regression |             |
+|  Name                                 | Type       | Comment |
+|---------------------------------------|------------|---------|
+| Is visible and contains working links | Regression |         |
+| Verify "click on logo functionality"  | Smoke      |         |
+
+## Footer
+|  Name                                 | Type       | Comment |
+|---------------------------------------|------------|---------|
+| Is visible and contains working links | Regression |         |
