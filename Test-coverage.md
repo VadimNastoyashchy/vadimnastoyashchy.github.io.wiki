@@ -1,9 +1,9 @@
 # Test coverage
 | Feature    | Smoke | Regression | Performance | Accessibility | Total | 
 | ---------- | ----- | ---------- | ----------- | ------------- | ----- | 
-| Homepage   | 2     | 5          | 1           | 1             | 9     |  
-| Header     |       |            |             |               |       |     
-| Footer     |       |            |             |               |       |     
+| Homepage   | 2     | 4          | 3           | 2             | 11    |  
+| Header     | 1     | 1          | 0           | 1             | 3     |     
+| Footer     | 0     | 1          | 0           | 1             | 2     |     
 
 
 # List of test cases
@@ -18,14 +18,18 @@
 | Complete Page Performance                                                     |  Performance       |             |
 | Check image load times are within acceptable limits                           |  Performance       |             |
 | Verify rapid page switches using pagination                                   |  Performance       |             |
+| Ensure no critical accessibility issues on public-facing pages                |  Accessibility     |             |
+| Check for WCAG A or AA level violations                                       |  Accessibility     |             |
 
 ## Header
-|  Name                                 | Type       | Comment |
-|---------------------------------------|------------|---------|
-| Is visible and contains working links | Regression |         |
-| Verify "click on logo functionality"  | Smoke      |         |
+|  Name                                     | Type          | Comment |
+|-------------------------------------------|---------------|---------|
+| Is visible and contains working links     | Regression    |         |
+| Verify "click on logo functionality"      | Smoke         |         |
+| Check header for accessibility violations | Accessibility |         |
 
 ## Footer
-|  Name                                 | Type       | Comment |
-|---------------------------------------|------------|---------|
-| Is visible and contains working links | Regression |         |
+|  Name                                     | Type          | Comment |
+|-------------------------------------------|---------------|---------|
+| Is visible and contains working links     | Regression    |         |
+| Check footer for accessibility violations | Accessibility |         |
