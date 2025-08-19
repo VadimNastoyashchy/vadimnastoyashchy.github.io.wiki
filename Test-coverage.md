@@ -1,7 +1,7 @@
 # Test coverage by feature
 | Feature       | Smoke | Regression | Performance | Accessibility | Total | 
 | ------------- | ----- | ---------- | ----------- | ------------- | ----- | 
-| Homepage      | 2     | 4          | 3           | 2             | 11    |  
+| Homepage      | 2     | 5          | 3           | 2             | 12    |  
 | Header        | 1     | 1          | 0           | 1             | 3     |     
 | Footer        | 0     | 1          | 0           | 1             | 2     |
 | Side Menu     | 0     | 2          | 1           | 1             | 4     |    
@@ -17,17 +17,18 @@
 # List of test cases
 
 ## Homepage
-|  Name                                                                         | Type              | Comment     |
-|-------------------------------------------------------------------------------|-------------------|-------------|
-| Verify user can open and read latest post                                     | Regression, Smoke |             |
-| Ensure the home page displays preview posts with correctly functioning links  | Regression, Smoke |             |
-| Verify pagination is navigate correctly                                       | Regression        |             |
-| GA Event is triggered from the Home Page                                      | Regression        |             |
-| Complete Page Performance                                                     | Performance       |             |
-| Check image load times are within acceptable limits                           | Performance       |             |
-| Verify rapid page switches using pagination                                   | Performance       |             |
-| Ensure no critical accessibility issues on public-facing pages                | Accessibility     |             |
-| Check for WCAG A or AA level violations                                       | Accessibility     |             |
+|  Name                                                                                                       | Type              | Comment     |
+|-------------------------------------------------------------------------------------------------------------|-------------------|-------------|
+| Verify user can open and read latest post                                                                   | Regression, Smoke |             |
+| Ensure the home page displays preview posts with correctly functioning links                                | Regression, Smoke |             |
+| Verify that posts on the home page are displayed in the correct chronological order (from newest to oldest) | Regression        |             |
+| Verify pagination is navigate correctly                                                                     | Regression        |             |
+| GA Event is triggered from the Home Page                                                                    | Regression        |             |
+| Complete Page Performance                                                                                   | Performance       |             |
+| Check image load times are within acceptable limits                                                         | Performance       |             |
+| Verify rapid page switches using pagination                                                                 | Performance       |             |
+| Ensure no critical accessibility issues on public-facing pages                                              | Accessibility     |             |
+| Check for WCAG A or AA level violations                                                                     | Accessibility     |             |
 
 ## Header
 |  Name                                     | Type          | Comment |
