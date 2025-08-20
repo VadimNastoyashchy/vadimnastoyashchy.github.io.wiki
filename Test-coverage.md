@@ -4,7 +4,7 @@
 | Homepage      | 2     | 5          | 3           | 2             | 12    |  
 | Header        | 1     | 1          | 0           | 1             | 3     |     
 | Footer        | 0     | 1          | 0           | 1             | 2     |
-| Side Menu     | 0     | 2          | 1           | 1             | 4     |    
+| Side Menu     | 0     | 4          | 1           | 1             | 6     |    
 | Search        | 1     | 8          | 0           | 0             | 9     | 
 | Post page     | 1     | 1          | 1           | 0             | 3     |
 | Mailchimp     | 0     | 1          | 0           | 0             | 1     |
@@ -44,12 +44,14 @@
 | Check footer for accessibility violations | Accessibility |         |
 
 ## Side Menu
-|  Name                                         | Type          | Comment |
-|-----------------------------------------------|---------------|---------|
-| Verify functionality and link navigation      | Regression    |         |
-| Navigation to the Home page from the side bar | Regression    |         |
-| Main Page Response after Sidebar Navigation   | Performance   |         |
-| Check navigation menu accessibility           | Accessibility |         |
+|  Name                                                                | Type          | Comment |
+|----------------------------------------------------------------------|---------------|---------|
+| Verify functionality and link navigation                             | Regression    |         |
+| Navigation to the Home page from the side bar                        | Regression    |         |
+| Verify menu opens and closes properly when clicking the menu icon    | Regression    |         |
+| Verify menu auto-closes when navigating to another page via the menu | Regression    |         |
+| Main Page Response after Sidebar Navigation                          | Performance   |         |
+| Check navigation menu accessibility                                  | Accessibility |         |
 
 ## Search
 |  Name                                                                    | Type              | Comment |
